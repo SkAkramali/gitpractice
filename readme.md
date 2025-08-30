@@ -4,7 +4,8 @@
   
   - git init
   - git status
-  - git log  
+  - git log
+  - git branch -M main  
   - git remote add origin url
   - git add . or git add File Name
   - git commit -m "message"
